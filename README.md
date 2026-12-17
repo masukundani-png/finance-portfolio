@@ -1,5 +1,8 @@
 # Finance portfolio: four projects
 
+**Live write-ups:** https://masukundani-png.github.io/finance.html (the finance projects as short memos)  
+**Portfolio:** https://masukundani-png.github.io/
+
 | Script | Project |
 |---|---|
 | `solar_appraisal.py` | Eswatini solar project appraisal |
